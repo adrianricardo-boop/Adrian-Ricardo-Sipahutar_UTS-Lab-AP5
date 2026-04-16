@@ -4,7 +4,7 @@ int main() {
     int n;
     int t1 = 0, t2 = 1, next = 0;
 
-    cout << "Masukkan suku ke-n (mulai dari 0): ";
+    cout << "Input: ";
     cin >> n;
 
     if (n < 0) {
@@ -20,7 +20,7 @@ int main() {
             t1 = t2;
             t2 = next;
         }
-        cout << "Nilai suku ke-" << n << " adalah: " << t2 << endl;
+        cout << " Output: " << t2 << endl;
     }
 
 }
